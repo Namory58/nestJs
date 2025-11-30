@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",                  // CommonJS pour compatibilité Prisma par défaut
+    "moduleResolution": "node",            // Node standard, pas besoin de nodenext ici
+    "esModuleInterop": true,               // Pour permettre les imports de modules CommonJS
+    "allowSyntheticDefaultImports": true,  // Support pour imports par défaut
+    "target": "es2020",                    // Cible moderne compatible Node 22
+    "sourceMap": true,                     // Générer les source maps
+    "outDir": "./dist",                     // Dossier de sortie
+    "baseUrl": "./",
+    "incremental": true,                   // Compilation incrémentale
+    "strict": true,                        // Active toutes les vérifications strictes
+    "strictNullChecks": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": false,
+    "emitDecoratorMetadata": true,         // Pour NestJS
+    "experimentalDecorators": true,
+    "isolatedModules": false,              // false pour CommonJS
+    "skipLibCheck": true,                  // Ignorer la vérification des types des librairies
+    "removeComments": true,
+    "strictBindCallApply": false,
+    "noFallthroughCasesInSwitch": false,
+    "declaration": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
